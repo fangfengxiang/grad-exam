@@ -1,0 +1,407 @@
+{
+  "asOf": "2026-12-13",
+  "targetEntryYear": 2028,
+  "scope": "四项目专项研究，不是全校招生排名或录取概率",
+  "finance2026": {
+    "first": 30,
+    "transfer": 46,
+    "transferInterviewListed": 62,
+    "transferListedAdmissionRatio": 0.7419354838709677,
+    "transferShare": 0.6052631578947368,
+    "english": {
+      "first": {
+        "n": 30,
+        "min": 49,
+        "median": 71.5,
+        "max": 90,
+        "bands": [
+          {
+            "lo": 39,
+            "hi": 49,
+            "count": 1
+          },
+          {
+            "lo": 50,
+            "hi": 59,
+            "count": 4
+          },
+          {
+            "lo": 60,
+            "hi": 69,
+            "count": 9
+          },
+          {
+            "lo": 70,
+            "hi": 79,
+            "count": 9
+          },
+          {
+            "lo": 80,
+            "hi": 89,
+            "count": 6
+          },
+          {
+            "lo": 90,
+            "hi": 100,
+            "count": 1
+          }
+        ]
+      },
+      "transfer": {
+        "n": 46,
+        "min": 44,
+        "median": 66.5,
+        "max": 87,
+        "bands": [
+          {
+            "lo": 39,
+            "hi": 49,
+            "count": 5
+          },
+          {
+            "lo": 50,
+            "hi": 59,
+            "count": 14
+          },
+          {
+            "lo": 60,
+            "hi": 69,
+            "count": 8
+          },
+          {
+            "lo": 70,
+            "hi": 79,
+            "count": 15
+          },
+          {
+            "lo": 80,
+            "hi": 89,
+            "count": 4
+          },
+          {
+            "lo": 90,
+            "hi": 100,
+            "count": 0
+          }
+        ]
+      },
+      "combined": {
+        "n": 76,
+        "min": 44,
+        "median": 67,
+        "max": 90,
+        "bands": [
+          {
+            "lo": 39,
+            "hi": 49,
+            "count": 6
+          },
+          {
+            "lo": 50,
+            "hi": 59,
+            "count": 18
+          },
+          {
+            "lo": 60,
+            "hi": 69,
+            "count": 17
+          },
+          {
+            "lo": 70,
+            "hi": 79,
+            "count": 24
+          },
+          {
+            "lo": 80,
+            "hi": 89,
+            "count": 10
+          },
+          {
+            "lo": 90,
+            "hi": 100,
+            "count": 1
+          }
+        ]
+      }
+    },
+    "total": {
+      "first": {
+        "n": 30,
+        "min": 167,
+        "median": 191.5,
+        "max": 239,
+        "bands": [
+          {
+            "lo": 166,
+            "hi": 179,
+            "count": 7
+          },
+          {
+            "lo": 180,
+            "hi": 189,
+            "count": 7
+          },
+          {
+            "lo": 190,
+            "hi": 199,
+            "count": 5
+          },
+          {
+            "lo": 200,
+            "hi": 209,
+            "count": 6
+          },
+          {
+            "lo": 210,
+            "hi": 219,
+            "count": 2
+          },
+          {
+            "lo": 220,
+            "hi": 300,
+            "count": 3
+          }
+        ]
+      },
+      "transfer": {
+        "n": 46,
+        "min": 168,
+        "median": 186.5,
+        "max": 236,
+        "bands": [
+          {
+            "lo": 166,
+            "hi": 179,
+            "count": 16
+          },
+          {
+            "lo": 180,
+            "hi": 189,
+            "count": 12
+          },
+          {
+            "lo": 190,
+            "hi": 199,
+            "count": 10
+          },
+          {
+            "lo": 200,
+            "hi": 209,
+            "count": 3
+          },
+          {
+            "lo": 210,
+            "hi": 219,
+            "count": 1
+          },
+          {
+            "lo": 220,
+            "hi": 300,
+            "count": 4
+          }
+        ]
+      },
+      "combined": {
+        "n": 76,
+        "min": 167,
+        "median": 187,
+        "max": 239,
+        "bands": [
+          {
+            "lo": 166,
+            "hi": 179,
+            "count": 23
+          },
+          {
+            "lo": 180,
+            "hi": 189,
+            "count": 19
+          },
+          {
+            "lo": 190,
+            "hi": 199,
+            "count": 15
+          },
+          {
+            "lo": 200,
+            "hi": 209,
+            "count": 9
+          },
+          {
+            "lo": 210,
+            "hi": 219,
+            "count": 3
+          },
+          {
+            "lo": 220,
+            "hi": 300,
+            "count": 7
+          }
+        ]
+      }
+    },
+    "englishAtMost48": {
+      "first": 0,
+      "transfer": 3,
+      "combined": 3
+    },
+    "englishAtMost50": {
+      "first": 1,
+      "transfer": 6,
+      "combined": 7
+    },
+    "method": "2026一志愿名单按125601筛选；调剂拟录取名单与调剂复试名单按姓名、专业、初试总分匹配，46/46；复试名单62人为获复试资格者，非实际到场人数；调剂复试PDF截图失败，按文本提取，统计待二次复核。仅匿名汇总。"
+  },
+  "programs": [
+    {
+      "id": "scut-auto",
+      "name": "华工自动化学院",
+      "code": "125601",
+      "plan2027": 30,
+      "planSource": "官方统考可用计划",
+      "applications2026": null,
+      "firstAdmitted2026": null,
+      "transferAdmitted2026": null,
+      "actualAdmitted2026": null,
+      "schoolLine2026": 166,
+      "ownLine2026": null,
+      "englishAdmittedMin": null,
+      "tuitionWan": 15,
+      "tuitionStatus": "第三方参考，待官方确认",
+      "years": 3,
+      "location": "广州",
+      "retest": "待核实专属复试科目及权重",
+      "gap": "2026未见该项目录取分项；2027首批实际数据、正式培养方案和导师清单待取得",
+      "evidence": "官方计划已确认，录取未知"
+    },
+    {
+      "id": "scut-finance",
+      "name": "华工经济与金融学院",
+      "code": "125601",
+      "plan2027": 40,
+      "planSource": "官方统考可用计划",
+      "applications2026": null,
+      "firstAdmitted2026": 30,
+      "transferAdmitted2026": 46,
+      "actualAdmitted2026": 76,
+      "schoolLine2026": 166,
+      "ownLine2026": 166,
+      "englishAdmittedMin": 44,
+      "tuitionWan": 15,
+      "tuitionStatus": "历史参考，2028待公布",
+      "years": 3,
+      "location": "广州",
+      "retest": "F97数字金融基础，闭卷120分钟；英语、政治、综合面试",
+      "gap": "一志愿复试名单正文不可读取；2026报考人数未核实；调剂单科匹配为文本复核",
+      "evidence": "官方拟录取名单及调剂复试名单"
+    },
+    {
+      "id": "hit",
+      "name": "哈工大商学院",
+      "code": "125600",
+      "plan2027": null,
+      "plan2026": 300,
+      "planSource": "2026复试方案全授课点",
+      "applications2026": null,
+      "firstAdmitted2026": null,
+      "transferAdmitted2026": null,
+      "actualAdmitted2026": null,
+      "schoolLine2026": 166,
+      "ownLine2026": 166,
+      "englishAdmittedMin": null,
+      "tuitionWan": 19.8,
+      "tuitionStatus": "2027官方",
+      "years": 2.5,
+      "location": "深圳等；2027未列广州",
+      "retest": "政治闭卷60分；面试240分（含外语、工程管理），初试+复试合计600；本科非同等学力无独立专业课笔试",
+      "gap": "2026复试名单附件无法访问；深圳单独报录及单科分布未知",
+      "evidence": "官方简章、复试方案；2025第三方"
+    },
+    {
+      "id": "jnu",
+      "name": "暨大管理学院",
+      "code": "125601",
+      "plan2027": 105,
+      "planSource": "2027简章转载，待官方统考计划复核",
+      "applications2026": null,
+      "firstAdmitted2026": null,
+      "transferAdmitted2026": null,
+      "actualAdmitted2026": null,
+      "schoolLine2026": null,
+      "ownLine2026": null,
+      "englishAdmittedMin": null,
+      "tuitionWan": 12,
+      "tuitionStatus": "2027简章转载",
+      "years": 3,
+      "location": "广州石牌",
+      "retest": "2026第二批调剂面试：专业知识、综合、外语、政治；校级初复试各50%；一志愿细则待核实",
+      "gap": "官方年度报录统计页面可定位但表格未返回；实际录取英语与2026全批次录取未知",
+      "evidence": "官方调剂公告及名单；2025第三方"
+    }
+  ],
+  "historical": [
+    {
+      "project": "华工金融",
+      "year": 2025,
+      "scope": "调剂",
+      "note": "官方复试方案F97金融管理综合；复试成绩笔试30%、综合50%、外语10%、政治10%"
+    },
+    {
+      "project": "哈工大",
+      "year": 2025,
+      "scope": "全商学院（第三方）",
+      "plan": 182,
+      "interviewListed": 101,
+      "admitted": 101,
+      "ratio": 1,
+      "transferPlan": 116,
+      "note": "原始名单未复核，不是深圳独立数据，也不是报名录取率"
+    },
+    {
+      "project": "暨大",
+      "year": 2025,
+      "scope": "一志愿（第三方）",
+      "interviewListed": 113,
+      "admitted": 109,
+      "ratio": 0.9646017699115044,
+      "transferPlan": 50,
+      "note": "实际报考人数及调剂最终录取人数待核实"
+    },
+    {
+      "project": "暨大",
+      "year": 2026,
+      "scope": "第二批调剂MEM（官方）",
+      "transferPlan": 10,
+      "interviewListed": 8,
+      "admitted": null,
+      "englishMinInterview": 39,
+      "englishMedianInterview": 57,
+      "englishMaxInterview": 77,
+      "totalMinInterview": 170,
+      "totalMaxInterview": 216,
+      "note": "不是全部调剂批次；名单PDF截图失败，文本可读"
+    }
+  ],
+  "sources": {
+    "scutPlan": "https://yz.scut.edu.cn/_upload/article/files/3e/8a/b77f81504aed9a0e4c99014a6f71/e89c2239-c5ac-463d-b3fb-94b95fa53492.pdf",
+    "scutRules": "https://yz.scut.edu.cn/2026/0930/c30108a636831/page.htm",
+    "auto": "https://www2.scut.edu.cn/automation/yjszs/list.htm",
+    "financeFirst": "https://www2.scut.edu.cn/economy/2026/0402/c24697a622409/page.htm",
+    "financeTransfer": "https://www2.scut.edu.cn/economy/2026/0413/c24697a624389/page.htm",
+    "financeTransferInterview": "https://www2.scut.edu.cn/economy/2026/0409/c24697a623155/page.htm",
+    "financeInterview": "https://www2.scut.edu.cn/economy/2026/0315/c24697a620092/page.htm",
+    "financeSyllabus": "https://www2.scut.edu.cn/economy/2025/1028/c27434a607013/page.htm",
+    "finance2025": "https://www2.scut.edu.cn/economy/2025/0329/c22421a582636/page.htm",
+    "scutStats": "https://yz.scut.edu.cn/2026/0730/c30736a633180/page.htm",
+    "hit2027": "https://hbs.hit.edu.cn/info/1015/4323.htm",
+    "hit2026": "https://emba.hit.edu.cn/info/1016/3846.htm",
+    "hitSyllabus": "https://hbs.hit.edu.cn/info/1016/3820.htm",
+    "hit2025": "https://www.educity.cn/mem/5395069.html",
+    "jnu2027": "https://www.mbachina.com/html/mbachina/202608/656217.html",
+    "jnuRules": "https://yz.jnu.edu.cn/2026/0318/c33059a851921/page.htm",
+    "jnuTransfer": "https://ms.jnu.edu.cn/2026/0410/c13218a853408/page.htm",
+    "jnuTransferList": "https://ms.jnu.edu.cn/_upload/article/files/d3/7e/40f8243941bfb65d863cf0582c3b/c964e079-06b7-444e-ac14-2efee1cb667c.pdf",
+    "jnuStats": "https://yz.jnu.edu.cn/2026/0723/c33067a861076/page.htm",
+    "jnu2025": "https://www.educity.cn/mem/5393394.html"
+  }
+}
